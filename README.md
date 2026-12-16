@@ -1,6 +1,6 @@
 # Salut, moi c'est Pierre-Alexis 👋
 
-Technicien **Helpdesk N2** depuis plus de 15 ans, je passe mes journées à dépanner, administrer et sécuriser des postes, des comptes et des réseaux.
+**21 ans d'expérience** dans l'informatique, aujourd'hui technicien **Helpdesk N2**, je passe mes journées à dépanner, administrer et sécuriser des postes, des comptes et des réseaux.
 Le soir, je construis mon **homelab** et des outils maison autour de la **cybersécurité**, de la **supervision** et de l'**automatisation**.
 
 - 🎓 En formation **Bachelor Administrateur système, réseau et cybersécurité** (Studi)
