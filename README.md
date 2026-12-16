@@ -4,7 +4,7 @@
 Le soir, je construis mon **homelab** et des outils maison autour de la **cybersécurité**, de la **supervision** et de l'**automatisation**.
 
 - 🎓 En formation **Bachelor Administrateur système, réseau et cybersécurité** (Studi)
-- 🛠️ Helpdesk N2 chez TP (ex-Arvato / Majorel)
+- 🛠️ Technicien Helpdesk N2 chez TP depuis 2009 · débuts en 2005 chez Arvato Healthcare (groupe devenu Majorel puis TP)
 - 🏠 Homelab : Raspberry Pi, NAS UGREEN, AdGuard Home, VPN, Wazuh
 - 📫 Me contacter : pa.fromont@gmail.com · [LinkedIn](https://www.linkedin.com/in/pierre-alexis-fromont-186193108)
 
